@@ -1,0 +1,56 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Campaign Brief",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Marketing Campaign Manager",
+      "nodeCategory": "agent",
+      "agent_id": "698b7c76c842cd45cda56f4b"
+    },
+    {
+      "id": "content_writer",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698b7c36f0ec4d8b7099bf17"
+    },
+    {
+      "id": "seo_analyst",
+      "type": "Agent",
+      "label": "SEO Analyst Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698b7c37c842cd45cda56f4a"
+    },
+    {
+      "id": "graphics_generator",
+      "type": "Agent",
+      "label": "Graphics Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "698b7c37cdfd6e2fd6797027"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "content_writer"
+    },
+    {
+      "source": "manager_agent",
+      "target": "seo_analyst"
+    },
+    {
+      "source": "manager_agent",
+      "target": "graphics_generator"
+    }
+  ]
+}

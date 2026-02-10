@@ -1,0 +1,76 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "698b7c37c842cd45cda56f4a",
+  "agent_purpose": "Performs keyword research, analyzes content for SEO optimization, provides meta descriptions and ranking suggestions",
+  "description": "SEO Analyst Agent returns structured SEO analysis with primary keywords (keyword, search_volume, difficulty), secondary keywords, meta title and description, heading structure (H1-H3), optimization checklist items, and strategic recommendations.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "primary_keywords": [
+          "any"
+        ],
+        "secondary_keywords": [
+          "any"
+        ],
+        "meta_title": "string",
+        "meta_description": "string",
+        "heading_structure": [
+          "any"
+        ],
+        "optimization_checklist": [
+          "any"
+        ],
+        "recommendations": [
+          "any"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "summary": "Invalid request. Please provide a specific campaign brief or content topic for analysis.",
+      "data": {
+        "primary_keywords": [],
+        "secondary_keywords": [],
+        "meta_title": "",
+        "meta_description": "",
+        "heading_structure": [],
+        "optimization_checklist": [],
+        "recommendations": []
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T18:51:35.368922",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "summary": "Invalid request. Please provide a specific campaign brief or content topic for analysis.",
+      "data": {
+        "primary_keywords": [],
+        "secondary_keywords": [],
+        "meta_title": "",
+        "meta_description": "",
+        "heading_structure": [],
+        "optimization_checklist": [],
+        "recommendations": []
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2023-10-10T12:00:00Z"
+    }
+  }
+}

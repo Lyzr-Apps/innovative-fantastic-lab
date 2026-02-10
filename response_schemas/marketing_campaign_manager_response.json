@@ -1,0 +1,137 @@
+{
+  "agent_name": "Marketing Campaign Manager",
+  "agent_id": "698b7c76c842cd45cda56f4b",
+  "agent_purpose": "Coordinates content, SEO, and graphics sub-agents to produce cohesive marketing campaigns",
+  "description": "Marketing Campaign Manager is a MANAGER agent that coordinates Content Writer, SEO Analyst, and Graphics Generator sub-agents. Returns aggregated output with content_deliverables (blog post, social posts, ad copy), seo_analysis (keywords, meta tags, heading structure, checklist, recommendations), visual_assets (blog header, Instagram, LinkedIn, Twitter images with preview URLs), and coordination_notes.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "campaign_topic": "string",
+        "target_audience": "string",
+        "content_deliverables": {
+          "blog_post": "string",
+          "social_media_captions": [
+            "string"
+          ],
+          "newsletter_blurb": "string"
+        },
+        "seo_analysis": {
+          "primary_keywords": [
+            "string"
+          ],
+          "secondary_keywords": [
+            "string"
+          ],
+          "optimization_recommendations": "string"
+        },
+        "visual_assets": {
+          "hero_banner": "string",
+          "social_media_graphics": [
+            "string"
+          ],
+          "email_header": "string"
+        },
+        "coordination_notes": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This campaign is designed to promote a new eco-friendly reusable water bottle line to health-conscious millennials. It provides engaging blog content, complete SEO keyword research, and vibrant branded graphics to ensure a consistent, impactful digital marketing push.",
+      "data": {
+        "campaign_topic": "Eco-friendly Reusable Water Bottles Launch",
+        "target_audience": "Health-conscious millennials (ages 22-38) interested in sustainable living and fitness",
+        "content_deliverables": {
+          "blog_post": "Stay Hydrated the Sustainable Way: Introducing Our Eco-Friendly Water Bottles",
+          "social_media_captions": [
+            "Ditch single-use plastics\u2014choose a greener sip! \ud83c\udf31 #HydrateGreen",
+            "Every refill counts. Join the eco-movement with us! \ud83d\udca7",
+            "Our bottles, your planet-friendly lifestyle. Reuse. Refill. Repeat."
+          ],
+          "newsletter_blurb": "Say hello to our new eco-friendly water bottles\u2014designed for a healthier you and a cleaner planet. Click to explore the colors and benefits!"
+        },
+        "seo_analysis": {
+          "primary_keywords": [
+            "eco-friendly water bottle",
+            "reusable water bottle",
+            "sustainable hydration"
+          ],
+          "secondary_keywords": [
+            "BPA-free bottle",
+            "green lifestyle product",
+            "plastic-free living"
+          ],
+          "optimization_recommendations": "Incorporate primary keywords in headings and meta descriptions. Target 'eco-friendly water bottle' for main product pages and use secondary keywords across blog and social channels for broader reach."
+        },
+        "visual_assets": {
+          "hero_banner": "A vibrant image featuring the product surrounded by greenery, water droplets, and an active millennial user.",
+          "social_media_graphics": [
+            "Instagram carousel illustrating the lifecycle of a reusable bottle versus single-use plastic.",
+            "Facebook post: Minimalist mockup with motivational sustainability quote in brand colors."
+          ],
+          "email_header": "Clean design with product foreground and 'Hydrate Green' tagline."
+        },
+        "coordination_notes": "All copy, imagery, and SEO recommendations maintain the brand\u2019s tone: optimistic, informative, and eco-driven. Graphic color palettes and messaging align with the website\u2019s modern green and blue hues. Messaging cohesively promotes sustainability and health, optimized for the identified keywords."
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Campaign Manager",
+      "timestamp": "2024-06-12T14:25:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T18:52:00.022262",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This campaign is designed to promote a new eco-friendly reusable water bottle line to health-conscious millennials. It provides engaging blog content, complete SEO keyword research, and vibrant branded graphics to ensure a consistent, impactful digital marketing push.",
+      "data": {
+        "campaign_topic": "Eco-friendly Reusable Water Bottles Launch",
+        "target_audience": "Health-conscious millennials (ages 22-38) interested in sustainable living and fitness",
+        "content_deliverables": {
+          "blog_post": "Stay Hydrated the Sustainable Way: Introducing Our Eco-Friendly Water Bottles",
+          "social_media_captions": [
+            "Ditch single-use plastics\u2014choose a greener sip! \ud83c\udf31 #HydrateGreen",
+            "Every refill counts. Join the eco-movement with us! \ud83d\udca7",
+            "Our bottles, your planet-friendly lifestyle. Reuse. Refill. Repeat."
+          ],
+          "newsletter_blurb": "Say hello to our new eco-friendly water bottles\u2014designed for a healthier you and a cleaner planet. Click to explore the colors and benefits!"
+        },
+        "seo_analysis": {
+          "primary_keywords": [
+            "eco-friendly water bottle",
+            "reusable water bottle",
+            "sustainable hydration"
+          ],
+          "secondary_keywords": [
+            "BPA-free bottle",
+            "green lifestyle product",
+            "plastic-free living"
+          ],
+          "optimization_recommendations": "Incorporate primary keywords in headings and meta descriptions. Target 'eco-friendly water bottle' for main product pages and use secondary keywords across blog and social channels for broader reach."
+        },
+        "visual_assets": {
+          "hero_banner": "A vibrant image featuring the product surrounded by greenery, water droplets, and an active millennial user.",
+          "social_media_graphics": [
+            "Instagram carousel illustrating the lifecycle of a reusable bottle versus single-use plastic.",
+            "Facebook post: Minimalist mockup with motivational sustainability quote in brand colors."
+          ],
+          "email_header": "Clean design with product foreground and 'Hydrate Green' tagline."
+        },
+        "coordination_notes": "All copy, imagery, and SEO recommendations maintain the brand\u2019s tone: optimistic, informative, and eco-driven. Graphic color palettes and messaging align with the website\u2019s modern green and blue hues. Messaging cohesively promotes sustainability and health, optimized for the identified keywords."
+      }
+    },
+    "metadata": {
+      "agent_name": "Marketing Campaign Manager",
+      "timestamp": "2024-06-12T14:25:00Z"
+    }
+  }
+}

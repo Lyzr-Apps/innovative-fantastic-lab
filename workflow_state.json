@@ -1,0 +1,59 @@
+{
+  "agents": [
+    {
+      "name": "Content Writer Agent",
+      "agent_id": "698b7c36f0ec4d8b7099bf17",
+      "type": "sub-agent",
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T18:45:52.150323",
+      "response_format": "standard",
+      "schema_file": "/app/nextjs-project/response_schemas/content_writer_agent_response.json",
+      "test_response_file": "/app/nextjs-project/test_responses/content_writer_agent.json"
+    },
+    {
+      "name": "SEO Analyst Agent",
+      "agent_id": "698b7c37c842cd45cda56f4a",
+      "type": "sub-agent",
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T18:46:09.271686",
+      "response_format": "standard",
+      "schema_file": "/app/nextjs-project/response_schemas/seo_analyst_agent_response.json",
+      "test_response_file": "/app/nextjs-project/test_responses/seo_analyst_agent.json"
+    },
+    {
+      "name": "Graphics Generator Agent",
+      "agent_id": "698b7c37cdfd6e2fd6797027",
+      "type": "sub-agent",
+      "has_image_output": true,
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T18:46:43.021769",
+      "response_format": "image_output",
+      "response_format_notes": "Returns {response, module_outputs} format with image URLs instead of standard {status, result, metadata}",
+      "schema_file": "/app/nextjs-project/response_schemas/graphics_generator_agent_response.json",
+      "test_response_file": "/app/nextjs-project/test_responses/graphics_generator_agent.json"
+    },
+    {
+      "name": "Marketing Campaign Manager",
+      "agent_id": "698b7c76c842cd45cda56f4b",
+      "type": "manager",
+      "managed_agent_ids": [
+        "698b7c36f0ec4d8b7099bf17",
+        "698b7c37c842cd45cda56f4a",
+        "698b7c37cdfd6e2fd6797027"
+      ],
+      "test_status": "passed",
+      "test_timestamp": "2026-02-10T18:48:04.263093",
+      "response_format": "manager_aggregated",
+      "response_format_notes": "Aggregates outputs from Content Writer, SEO Analyst, and Graphics Generator into content_deliverables, seo_analysis, and visual_assets sections",
+      "schema_file": "/app/nextjs-project/response_schemas/marketing_campaign_manager_response.json",
+      "test_response_file": "/app/nextjs-project/test_responses/marketing_campaign_manager.json"
+    }
+  ],
+  "testing_complete": true,
+  "testing_summary": {
+    "total_agents": 4,
+    "passed": 4,
+    "failed": 0,
+    "tested_at": "2026-02-10T18:48:04.263093"
+  }
+}

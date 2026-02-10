@@ -1,0 +1,180 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "698b7c36f0ec4d8b7099bf17",
+  "agent_purpose": "Drafts engaging marketing content including blog posts, social captions, and ad copy",
+  "description": "Content Writer Agent produces structured marketing content with blog posts (title, content, summary), social media posts per platform (Instagram, Twitter/X, LinkedIn, Facebook) with captions and hashtags, and ad copy with headlines, body copy, and CTAs.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "blog_post": {
+          "title": "string",
+          "content": "string",
+          "summary": "string"
+        },
+        "social_media": [
+          {
+            "platform": "string",
+            "caption": "string",
+            "hashtags": [
+              "string"
+            ]
+          }
+        ],
+        "ad_copy": {
+          "headlines": [
+            "string"
+          ],
+          "body_copy": "string",
+          "ctas": [
+            "string"
+          ]
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Created a set of sample marketing content to demonstrate blog, social media, and ad copy for a fictional productivity app campaign.",
+      "data": {
+        "blog_post": {
+          "title": "Boost Your Productivity: Discover the App That Changes Everything",
+          "content": "In today's fast-paced world, staying on top of your tasks can feel overwhelming. But what if you could take control of your time, minimize distractions, and achieve more, every single day? Introducing Productivio\u2014the app designed to make productivity effortless and enjoyable.\n\n## Why Productivity Apps Matter\nFrom tracking deadlines to managing daily to-dos, productivity apps equip you with tools to organize your life. Yet, many apps complicate rather than simplify. Productivio stands apart by focusing on ease of use, customizable workflows, and smart reminders that adapt to your habits.\n\n## Features That Set Productivio Apart\n- **Intuitive Interface:** No learning curve\u2014just install and get started.\n- **Personalized Task Lists:** Tailored task suggestions that help you achieve your goals.\n- **Seamless Integrations:** Syncs with your calendar, email, and favorite tools.\n- **Focus Mode:** Block distractions and get into the zone with just one tap.\n\n## User Success Stories\nThousands of users have transformed their routines with Productivio. Jane, a busy project manager, shares, 'My productivity has doubled since I started using the app. The focus mode alone is a game-changer!'\n\n## Take Control of Your Day\nReady to see how Productivio can help you take charge of your schedule and unlock your full potential? Download today and start your journey to a more productive you.\n\n**Try Productivio now and experience the power of productivity at your fingertips!**",
+          "summary": "A blog post introducing Productivio, outlining its key features, benefits, and user testimonials, with a strong CTA to download and try the app."
+        },
+        "social_media": [
+          {
+            "platform": "Instagram",
+            "caption": "Take control of your day \ud83d\udc4a Maximize your time & crush your goals with Productivio. Ready to boost your productivity? \ud83d\udcf2",
+            "hashtags": [
+              "#Productivity",
+              "#LifeHack",
+              "#Productivio"
+            ]
+          },
+          {
+            "platform": "Twitter/X",
+            "caption": "Make every day productive with Productivio! Streamline tasks, minimize distractions, & achieve more. Try it today \ud83d\udc49",
+            "hashtags": [
+              "#Productivity",
+              "#TaskManagement",
+              "#AppLaunch"
+            ]
+          },
+          {
+            "platform": "LinkedIn",
+            "caption": "Revolutionize how you work. Productivio empowers professionals to optimize time, focus, and achieve big goals. Discover your new productivity partner.",
+            "hashtags": [
+              "#ProductivityTools",
+              "#WorkSmarter",
+              "#Productivio"
+            ]
+          },
+          {
+            "platform": "Facebook",
+            "caption": "Ready to level up your productivity game? Productivio helps you stay organized, focused, and motivated\u2014all day long. Download now and unlock your best self!",
+            "hashtags": [
+              "#StayProductive",
+              "#AppOfTheDay",
+              "#GetOrganized"
+            ]
+          }
+        ],
+        "ad_copy": {
+          "headlines": [
+            "Unlock Your Productivity Potential",
+            "Make Every Minute Count with Productivio",
+            "Your Productivity, Supercharged"
+          ],
+          "body_copy": "Tired of juggling endless tasks and missing deadlines? Productivio simplifies your life with smart task management, personalized suggestions, and powerful focus tools. Experience the app that actually helps you get things done\u2014fast.",
+          "ctas": [
+            "Download Now",
+            "Start Your Free Trial",
+            "Boost Productivity Today"
+          ]
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2024-06-14T15:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T18:51:32.965114",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Created a set of sample marketing content to demonstrate blog, social media, and ad copy for a fictional productivity app campaign.",
+      "data": {
+        "blog_post": {
+          "title": "Boost Your Productivity: Discover the App That Changes Everything",
+          "content": "In today's fast-paced world, staying on top of your tasks can feel overwhelming. But what if you could take control of your time, minimize distractions, and achieve more, every single day? Introducing Productivio\u2014the app designed to make productivity effortless and enjoyable.\n\n## Why Productivity Apps Matter\nFrom tracking deadlines to managing daily to-dos, productivity apps equip you with tools to organize your life. Yet, many apps complicate rather than simplify. Productivio stands apart by focusing on ease of use, customizable workflows, and smart reminders that adapt to your habits.\n\n## Features That Set Productivio Apart\n- **Intuitive Interface:** No learning curve\u2014just install and get started.\n- **Personalized Task Lists:** Tailored task suggestions that help you achieve your goals.\n- **Seamless Integrations:** Syncs with your calendar, email, and favorite tools.\n- **Focus Mode:** Block distractions and get into the zone with just one tap.\n\n## User Success Stories\nThousands of users have transformed their routines with Productivio. Jane, a busy project manager, shares, 'My productivity has doubled since I started using the app. The focus mode alone is a game-changer!'\n\n## Take Control of Your Day\nReady to see how Productivio can help you take charge of your schedule and unlock your full potential? Download today and start your journey to a more productive you.\n\n**Try Productivio now and experience the power of productivity at your fingertips!**",
+          "summary": "A blog post introducing Productivio, outlining its key features, benefits, and user testimonials, with a strong CTA to download and try the app."
+        },
+        "social_media": [
+          {
+            "platform": "Instagram",
+            "caption": "Take control of your day \ud83d\udc4a Maximize your time & crush your goals with Productivio. Ready to boost your productivity? \ud83d\udcf2",
+            "hashtags": [
+              "#Productivity",
+              "#LifeHack",
+              "#Productivio"
+            ]
+          },
+          {
+            "platform": "Twitter/X",
+            "caption": "Make every day productive with Productivio! Streamline tasks, minimize distractions, & achieve more. Try it today \ud83d\udc49",
+            "hashtags": [
+              "#Productivity",
+              "#TaskManagement",
+              "#AppLaunch"
+            ]
+          },
+          {
+            "platform": "LinkedIn",
+            "caption": "Revolutionize how you work. Productivio empowers professionals to optimize time, focus, and achieve big goals. Discover your new productivity partner.",
+            "hashtags": [
+              "#ProductivityTools",
+              "#WorkSmarter",
+              "#Productivio"
+            ]
+          },
+          {
+            "platform": "Facebook",
+            "caption": "Ready to level up your productivity game? Productivio helps you stay organized, focused, and motivated\u2014all day long. Download now and unlock your best self!",
+            "hashtags": [
+              "#StayProductive",
+              "#AppOfTheDay",
+              "#GetOrganized"
+            ]
+          }
+        ],
+        "ad_copy": {
+          "headlines": [
+            "Unlock Your Productivity Potential",
+            "Make Every Minute Count with Productivio",
+            "Your Productivity, Supercharged"
+          ],
+          "body_copy": "Tired of juggling endless tasks and missing deadlines? Productivio simplifies your life with smart task management, personalized suggestions, and powerful focus tools. Experience the app that actually helps you get things done\u2014fast.",
+          "ctas": [
+            "Download Now",
+            "Start Your Free Trial",
+            "Boost Productivity Today"
+          ]
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2024-06-14T15:00:00Z"
+    }
+  }
+}

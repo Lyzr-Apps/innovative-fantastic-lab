@@ -1,0 +1,103 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "698b7c37c842cd45cda56f4a",
+  "test_input": "Analyze SEO opportunities for a Summer Product Launch campaign targeting Social Media Managers. Provide keyword research, meta descriptions, heading structure, and optimization recommendations.",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "This analysis provides a comprehensive SEO strategy for a Summer Product Launch campaign targeting Social Media Managers, including keyword research and optimization recommendations.",
+      "data": {
+        "primary_keywords": [
+          {
+            "keyword": "summer product launch",
+            "search_volume": "1,200",
+            "difficulty": "45"
+          },
+          {
+            "keyword": "social media marketing strategies",
+            "search_volume": "2,000",
+            "difficulty": "50"
+          },
+          {
+            "keyword": "launching products on social media",
+            "search_volume": "800",
+            "difficulty": "40"
+          }
+        ],
+        "secondary_keywords": [
+          "seasonal marketing",
+          "social media engagement",
+          "product launch tips",
+          "summer marketing strategies"
+        ],
+        "meta_title": "Effective Summer Product Launch for Social Media Managers",
+        "meta_description": "Discover top strategies for a successful summer product launch targeting social media managers. Boost engagement and sales with our expert guide.",
+        "heading_structure": [
+          {
+            "level": "H1",
+            "text": "Ultimate Guide to Summer Product Launch for Social Media Managers"
+          },
+          {
+            "level": "H2",
+            "text": "Understanding Your Audience"
+          },
+          {
+            "level": "H2",
+            "text": "Creating a Summer Campaign Strategy"
+          },
+          {
+            "level": "H3",
+            "text": "Choosing the Right Social Media Platforms"
+          },
+          {
+            "level": "H2",
+            "text": "Optimizing Content for Engagement"
+          },
+          {
+            "level": "H3",
+            "text": "Visuals and Messaging Best Practices"
+          },
+          {
+            "level": "H2",
+            "text": "Analyzing Results and Adjusting Strategy"
+          }
+        ],
+        "optimization_checklist": [
+          "Include primary keywords in the first 100 words of content",
+          "Use descriptive image alt text relevant to the content",
+          "Ensure URL structure is concise and includes the primary keyword",
+          "Incorporate internal links to related blog posts or landing pages",
+          "Utilize header tags appropriately for content hierarchy"
+        ],
+        "recommendations": [
+          "Create engaging visuals and videos showcasing the product for social media",
+          "Encourage user-generated content to enhance visibility and engagement",
+          "Leverage seasonal trends and hashtags to boost reach during the summer",
+          "Plan promotional events or giveaways to generate buzz around the launch"
+        ]
+      }
+    },
+    "metadata": {
+      "agent_name": "SEO Analyst Agent",
+      "timestamp": "2023-10-08T12:00:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.primary_keywords": "array",
+    "result.data.primary_keywords[].keyword": "string",
+    "result.data.primary_keywords[].search_volume": "string",
+    "result.data.primary_keywords[].difficulty": "string",
+    "result.data.secondary_keywords": "array",
+    "result.data.meta_title": "string",
+    "result.data.meta_description": "string",
+    "result.data.heading_structure": "array",
+    "result.data.heading_structure[].level": "string",
+    "result.data.heading_structure[].text": "string",
+    "result.data.optimization_checklist": "array",
+    "result.data.recommendations": "array"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T18:46:09.271686"
+}

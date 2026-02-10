@@ -6,8 +6,8 @@ import { IframeLoggerInit } from '@/components/IframeLoggerInit'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Next.js App',
-  description: 'Built with Next.js, React, and Tailwind CSS',
+  title: 'Marketing Command Center',
+  description: 'AI-powered marketing campaign platform with content creation, SEO optimization, and visual asset generation',
 }
 
 export default function RootLayout({

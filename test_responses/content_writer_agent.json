@@ -1,0 +1,75 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "698b7c36f0ec4d8b7099bf17",
+  "test_input": "Create marketing content for a Summer Product Launch campaign targeting Social Media Managers. Content types needed: Blog Post and Social Media posts. Brand voice: professional yet energetic, innovative, forward-thinking.",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "Marketing content for a Summer Product Launch tailored to social media managers, featuring an engaging blog post and energetic, professional social media captions across major platforms.",
+      "data": {
+        "blog_post": {
+          "title": "Kick Off Summer with the Ultimate Social Media Toolkit: Your 2024 Launchpad",
+          "content": "Introduction\nSummer is here, and it\u2019s not just the temperatures that are soaring\u2014so are the opportunities for social media managers! As brands look to capitalize on summer buzz, standing out online is more vital than ever. Ready to supercharge your strategy? Discover our innovative Summer Product Launch designed exclusively for forward-thinking social media pros like you.\n\nThe Heat Is On: Why Summer Campaigns Matter\nThe summer season brings unique online engagement spikes as audiences seek inspiration, entertainment, and connection. Savvy brands know this is the moment to shine. But cutting through the noise requires tools steeped in creativity and efficiency. Our newest suite is tailored to set you apart\u2014whether you're riding the latest trends or inventing your own!\n\nWhat\u2019s Hot: Key Features of Our Summer Product Launch\n- **Content Scheduler 2.0:** Plan, preview, and optimize posts for every platform in one sleek dashboard.\n- **AI-Powered Insights:** Real-time analytics with action-driven recommendations to elevate ROI.\n- **Trend Tracker:** Stay ahead with curated alerts for viral hashtags, memes, and content formats.\n- **Collaboration Hub:** Seamlessly manage teams, approvals, and creative assets\u2014wherever your summer takes you.\n\nInnovate and Elevate: How Social Media Managers Win This Summer\nOur new tools empower you to:\n- Increase workflow efficiency and reduce manual tasks\n- Recognize and leverage trends instantly\n- Offer measurable insights to clients and stakeholders\n- Inspire your team to creativity with a centralized hub\n\nConclusion\nThis summer, step into a new era of social media management. With our all-new toolkit, you\u2019re not just riding the wave\u2014you\u2019re leading it. Don\u2019t let another trend pass you by. Get ready to captivate, engage, and grow like never before.\n\nCall to Action: Ready to take your summer strategy to the next level? Explore our Summer Product Launch and get started today!",
+          "summary": "This blog post introduces the latest summer-focused social media manager toolkit, outlining key features and benefits, and inspires social media pros to elevate their campaigns with innovative tools."
+        },
+        "social_media": [
+          {
+            "platform": "Instagram",
+            "caption": "Summer just got smarter! Level-up your brand\u2019s online presence with our brand-new toolkit, crafted for social media managers who lead, innovate, and inspire. Ready to own the season?",
+            "hashtags": ["#SummerLaunch", "#SocialMediaManager", "#InnovateYourFeed", "#DigitalStrategy"]
+          },
+          {
+            "platform": "Twitter/X",
+            "caption": "Get ahead of the summer trends! Our new toolkit empowers social media managers to plan, track, and win\u2014all season long. #SocialMediaManagers #SummerLaunch",
+            "hashtags": ["#SocialMediaManagers", "#SummerLaunch", "#DigitalInnovation"]
+          },
+          {
+            "platform": "LinkedIn",
+            "caption": "This summer, empower your strategy with innovation. Our newly launched toolkit equips social media managers with cutting-edge features to streamline, analyze, and lead. Discover the difference\u2014become a pioneer this season.",
+            "hashtags": ["#SocialMediaTools", "#SummerStrategy", "#MarketingInnovation", "#Leadership"]
+          },
+          {
+            "platform": "Facebook",
+            "caption": "Say hello to hassle-free content planning, smarter insights, and real-time trend tracking. Our Summer Product Launch is the must-have toolkit for social media managers ready to make waves. Dive in!",
+            "hashtags": ["#SummerLaunch", "#MakeWaves", "#SMMToolkit", "#ForwardThinking"]
+          }
+        ],
+        "ad_copy": {
+          "headlines": [
+            "Ignite Your Summer Campaigns with Our New Toolkit",
+            "Lead the Social Media Waves This Summer",
+            "Transform Your Summer Strategy: The Ultimate Toolkit"
+          ],
+          "body_copy": "Introducing the summer\u2019s most anticipated toolkit\u2014for social media managers who want to make an impact. Streamline content, get deep insights, and catch the next big trend before it goes viral. Ready to turn up your strategy? Try our Summer Product Launch now.",
+          "ctas": [
+            "See the Toolkit in Action",
+            "Start Your Summer Upgrade",
+            "Lead the Conversation\u2014Join Now"
+          ]
+        }
+      }
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2024-06-13T14:09:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.blog_post": "object",
+    "result.data.blog_post.title": "string",
+    "result.data.blog_post.content": "string",
+    "result.data.blog_post.summary": "string",
+    "result.data.social_media": "array",
+    "result.data.social_media[].platform": "string",
+    "result.data.social_media[].caption": "string",
+    "result.data.social_media[].hashtags": "array",
+    "result.data.ad_copy": "object",
+    "result.data.ad_copy.headlines": "array",
+    "result.data.ad_copy.body_copy": "string",
+    "result.data.ad_copy.ctas": "array"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T18:45:52.150323"
+}

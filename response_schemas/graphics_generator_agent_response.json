@@ -1,0 +1,43 @@
+{
+  "agent_name": "Graphics Generator Agent",
+  "agent_id": "698b7c37cdfd6e2fd6797027",
+  "agent_purpose": "Creates marketing visuals including social media graphics, blog headers, and promotional banners",
+  "description": "Graphics Generator Agent uses IMAGE OUTPUT format {response, module_outputs} instead of standard {status, result, metadata}. Returns generated image URLs with descriptions. The module_outputs.images array contains objects with type, title, description, intended_use, and preview_url fields. The response field is a text summary.",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Graphics Generator Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Absolutely! Here\u2019s a sample response based on a hypothetical campaign brief:\n\nCampaign Brief:\n- Topic: Launching a new eco-friendly reusable water bottle\n- Brand Guidelines: Modern, clean, green and blue color palette, sans-serif typography\n- Target Audience: Environmentally-conscious millennials (age 25\u201335), urban dwellers\n\nSample Marketing Visual Response\n\nAnalysis\nThe campaign is aimed at millennials who care about sustainability. The brand identity is modern, clean, and uses green/blue colors that evoke environmental consciousness and trust. Visuals must look fresh, minimal, and dynamic to attract attention on digital platforms.\n\nImage 1: Social Media Post  \nDescription: A square graphic featuring the new water bottle at the center on a textured light green background, accented with eco-friendly iconography (recycling symbol, leaves). White, bold sans-serif text reads: \u201cSip Sustainably.\u201d Subtext: \u201cIntroducing our new reusable bottle.\u201d A subtle blue highlight emphasizes the bottle\u2019s features. Intended for use on Instagram and Facebook to grab instant attention with color psychology of green (nature, sustainability) and blue (trust, loyalty).\n\nImage 2: Blog Header  \nDescription: A wide header image showing an urban setting with a young professional holding the eco-bottle, cityscape blurred in the background. Overlay text: \u201cEco-Friendly Hydration, Anytime, Anywhere\u201d in brand\u2019s clean sans-serif font. The image uses a cool blue filter for unity. This header is designed for a blog post about the benefits of switching to reusable bottles, establishing brand authority and relatability.\n\nImage 3: Promotional Banner  \nDescription: A horizontal web banner (728x90px) with a repeating wave pattern in green and blue. On the left, the product is showcased with a \u201c20% Off Launch Offer\u201d badge in solid blue. Call-to-action button: \u201cShop Now\u201d in white text on a bold green background. This banner leverages strong color contrast and clear hierarchy to drive immediate clicks and conversions on e-commerce or partner websites.\n\nContext & Visual Hierarchy\n- Each image follows the color and typography guidelines, ensuring brand consistency.\n- The primary product is always prominent, with calls-to-action in contrasting, brand-approved colors.\n- Iconography and urban settings are chosen to resonate with the target audience\u2019s values and lifestyle.\n- Clear text hierarchy: campaign message first, benefits or offers second, CTA last, ensuring information is easy to scan.\n\nIf you provide a specific campaign brief, I can generate tailored marketing visuals and descriptions just for your needs!",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
+}
